@@ -1,0 +1,66 @@
+body{
+font-family: Arial;
+text-align:center;
+background:#f2f2f2;
+}
+
+.login-box{
+width:300px;
+margin:auto;
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0px 0px 10px gray;
+}
+
+input, select{
+width:90%;
+padding:10px;
+margin:10px;
+}
+
+button{
+padding:10px 20px;
+background:#007BFF;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+.topbar{
+display:flex;
+justify-content:space-between;
+background:black;
+color:white;
+padding:10px;
+}
+
+#slots,
+#adminSlots{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:15px;
+margin-top:20px;
+max-width:600px;
+margin-left:auto;
+margin-right:auto;
+}
+
+.slot{
+width:60px;
+height:60px;
+display:flex;
+align-items:center;
+justify-content:center;
+border:2px solid #333;
+border-radius:50%;   /* makes circle */
+cursor:pointer;
+background:#cfe3d6;
+font-weight:bold;
+}
+
+.slot.booked{
+background:#ff6b6b;
+color:white;
+}

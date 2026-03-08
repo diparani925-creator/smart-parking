@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Smart Parking System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Smart Parking System</h1>
+
+<div class="login-box">
+
+<h2>Login</h2>
+
+<select id="role" onchange="toggleAdminOptions()">
+<option value="customer">Customer</option>
+<option value="admin">Admin</option>
+</select>
+
+<input type="text" placeholder="Username" id="username">
+
+<input type="password" placeholder="Password" id="password">
+
+<!-- Vehicle Number Input -->
+<div id="vehicleField">
+<input type="text" placeholder="Enter Vehicle Number" id="vehicle">
+</div>
+
+<!-- ADMIN SLOT CONTROL -->
+<div id="adminOptions" style="display:none;">
+
+<h3>Set Number of Parking Slots</h3>
+
+<input type="number" id="slotCount" placeholder="Enter number of slots">
+
+</div>
+
+<!-- Forgot Password -->
+<p>
+<a href="#" onclick="forgotPassword()">Forgot Password?</a>
+</p>
+
+<button onclick="login()">Login</button>
+
+</div>
+
+<script src="script.js"></script>
+
+<script>
+function toggleAdminOptions(){
+
+let role = document.getElementById("role").value;
+let adminDiv = document.getElementById("adminOptions");
+
+if(role === "admin"){
+adminDiv.style.display = "block";
+}else{
+adminDiv.style.display = "none";
+}
+
+}
+</script>
+
+</body>
+</html>

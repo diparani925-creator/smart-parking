@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Parking Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+<h2>Admin Dashboard</h2>
+<button class="logout-btn" onclick="logout()">Logout</button>
+</div>
+
+<!-- MAIN CONTAINER -->
+<div class="dashboard">
+
+<h3>Parking Slot Management</h3>
+
+<!-- SLOT CONTROL PANEL -->
+<div class="control-panel">
+
+<div class="input-group">
+<label>Set Number of Parking Slots</label>
+<input type="number" id="slotCount" placeholder="Enter number of slots">
+</div>
+
+<div class="button-group">
+<button class="create-btn" onclick="createAdminSlots()">Create Slots</button>
+<button class="reset-btn" onclick="resetSlots()">Reset All Slots</button>
+</div>
+
+</div>
+
+<!-- SLOT DISPLAY AREA -->
+<div class="slot-container">
+<h3>Parking Slots</h3>
+<div id="adminSlots"></div>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+```
